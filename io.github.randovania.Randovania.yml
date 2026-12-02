@@ -33,8 +33,8 @@ modules:
       - type: archive
         archive-type: tar-gzip
         url: 
-          https://github.com/randovania/randovania/releases/download/v12.0.0/randovania-12.0.0-linux.tar.gz
-        sha256: 7b31757e184a4135924ed41f22605cf6b08f3bd589e04f4c209510ae1154ddab
+          https://github.com/randovania/randovania/releases/download/v12.1.0/randovania-12.1.0-linux.tar.gz
+        sha256: 7d92053013aac76a811aca5d752270ec11c8a68c3aeb90053cab6dc581f18fdb
         x-checker-data:
           type: json
           url: https://api.github.com/repos/randovania/randovania/releases/latest
